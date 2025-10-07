@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://picsum.photos/300/600?random=1",
+    "title": "ChatMaster",
+    "companyName": "TalkTech Inc.",
+    "id": 1,
+    "description": "An AI chat assistant to help you talk, learn, and explore new ideas.",
+    "size": 25.3,
+    "reviews": 10234,
+    "ratingAvg": 4.6,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 2300 },
+      { "name": "5 star", "count": 7354 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/300/600?random=2",
+    "title": "FitTrack",
+    "companyName": "HealthWire Ltd.",
+    "id": 2,
+    "description": "Track your fitness, steps, sleep, and health goals in one app.",
+    "size": 32.7,
+    "reviews": 8765,
+    "ratingAvg": 4.3,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 580 },
+      { "name": "4 star", "count": 1900 },
+      { "name": "5 star", "count": 5935 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/300/600?random=3",
+    "title": "SnapCook",
+    "companyName": "FoodieApps Co.",
+    "id": 3,
+    "description": "Scan ingredients and get recipes instantly. Your smart kitchen companion.",
+    "size": 18.2,
+    "reviews": 5400,
+    "ratingAvg": 4.5,
+    "downloads": 200000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 1380 },
+      { "name": "5 star", "count": 3600 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/300/600?random=4",
+    "title": "MindSpace",
+    "companyName": "CalmLabs",
+    "id": 4,
+    "description": "Meditation and mindfulness for your everyday mental wellness.",
+    "size": 22.9,
+    "reviews": 12000,
+    "ratingAvg": 4.8,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 10000 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/300/600?random=5",
+    "title": "Learnify",
+    "companyName": "EduTech Global",
+    "id": 5,
+    "description": "Access video courses, practice quizzes, and track your learning progress.",
+    "size": 40.5,
+    "reviews": 15400,
+    "ratingAvg": 4.4,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 8400 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/300/600?random=6",
+    "title": "TravelMate",
+    "companyName": "WanderTech",
+    "id": 6,
+    "description": "Plan, book, and explore travel itineraries with ease.",
+    "size": 28.4,
+    "reviews": 9200,
+    "ratingAvg": 4.2,
+    "downloads": 450000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 260 },
+      { "name": "3 star", "count": 820 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 3900 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/300/600?random=7",
+    "title": "ShopEase",
+    "companyName": "RetailSoft",
+    "id": 7,
+    "description": "Browse deals, order groceries & essentials with fast delivery.",
+    "size": 36.1,
+    "reviews": 20300,
+    "ratingAvg": 4.7,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 5400 },
+      { "name": "5 star", "count": 14400 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/300/600?random=8",
+    "title": "NewsPulse",
+    "companyName": "MediaStream",
+    "id": 8,
+    "description": "Stay up‑to‑date with news summaries, topics, & personalized feed.",
+    "size": 20.0,
+    "reviews": 11000,
+    "ratingAvg": 4.1,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3400 },
+      { "name": "5 star", "count": 5500 }
+    ]
+  }
+]
