@@ -4,6 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import React from "react";
 import heropng from "../../../assets/hero.png";
 import { Link } from "react-router";
+import TrendingApps from "./TrendingApps/TrendingApps";
 const Home = () => {
   return (
     <div className="text-center pt-[80px]">
@@ -37,25 +38,26 @@ const Home = () => {
         <img src={heropng} alt="" />
       </div>
       <div className="bg-gradient-to-br from-blue-500 to-purple-600 text-white">
-        <h2 className="inter font-semibold text-[48px] text-center pt-[80px]">Trusted by Millions, Built for You</h2>
-        <div className="mt-[40px] pb-[80px]">
+        <h2 className="inter font-extrabold text-[48px] text-center pt-[80px]">Trusted by Millions, Built for You</h2>
+        <div className="mt-[40px] pb-[80px] flex justify-center gap-[200px]">
           <div className="text-white">
             <p className="inter">Total Downloads</p>
-            <h1 className="inter text-[65px] font-extrabold">29.6M</h1>
+            <h1 className=" text-[65px] font-extrabold">29.6M</h1>
             <p className="inter">21% more than last month</p>
           </div>
           <div>
-            <p className="inter">Total Downloads</p>
-            <h1 className="inter text-[65px] font-extrabold">29.6M</h1>
-            <p className="inter">21% more than last month</p>
+            <p className="inter">Total Reviews</p>
+            <h1 className=" text-[65px] font-extrabold">906K</h1>
+            <p className="inter">46% more than last month</p>
           </div>
           <div>
-            <p className="inter">Total Downloads</p>
-            <h1 className="inter text-[65px] font-extrabold">29.6M</h1>
-            <p className="inter">21% more than last month</p>
+            <p className="inter">Active Apps</p>
+            <h1 className=" text-[65px] font-extrabold">132+</h1>
+            <p className="inter">46% more than last month</p>
           </div>
         </div>
       </div>
+      <TrendingApps></TrendingApps>
     </div>
   );
 };

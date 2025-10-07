@@ -11,10 +11,14 @@ export const router = createBrowserRouter([
         index: true,
         Component: Home,
       },
+      {
+        path: "/apps",
+        element: <div>All apps</div>,
+      },
+      {
+        path: "/apps/:id",
+        element: <div>details</div>,
+      },
     ],
-  },
-  {
-    path: "/apps",
-    element: <div>hey</div>,
   },
 ]);

@@ -31,8 +31,8 @@ const Navbar = () => {
             <li className="inter font-semibold">
               <NavLink to={"/"}>Home</NavLink>
             </li>
-            <li>
-              <a>Apps</a>
+            <li className="inter font-semibold">
+              <NavLink to={"/apps"}>Apps</NavLink>
             </li>
             <li>
               <a>Installation</a>

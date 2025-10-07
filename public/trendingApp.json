@@ -1,146 +1,146 @@
 [
   {
-    "image": "https://picsum.photos/300/600?random=1",
-    "title": "ChatMaster",
-    "companyName": "TalkTech Inc.",
+    "image": "https://i.ibb.co.com/bq1gBQw/img13.jpg",
+    "title": "TaskFlow",
+    "companyName": "ZenTech Solutions",
     "id": 1,
-    "description": "An AI chat assistant to help you talk, learn, and explore new ideas.",
-    "size": 25.3,
-    "reviews": 10234,
+    "description": "A modern task management app designed to boost your productivity with AI.",
+    "size": 42,
+    "reviews": 1345,
     "ratingAvg": 4.6,
-    "downloads": 500000,
+    "downloads": 520000,
     "ratings": [
-      { "name": "1 star", "count": 150 },
+      { "name": "1 star", "count": 45 },
       { "name": "2 star", "count": 90 },
-      { "name": "3 star", "count": 420 },
-      { "name": "4 star", "count": 2300 },
-      { "name": "5 star", "count": 7354 }
+      { "name": "3 star", "count": 210 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 600 }
     ]
   },
   {
-    "image": "https://picsum.photos/300/600?random=2",
-    "title": "FitTrack",
-    "companyName": "HealthWire Ltd.",
+    "image": "https://i.ibb.co.com/j9FvRCTL/img14.jpg",
+    "title": "PhotoCraft",
+    "companyName": "Pixel Dynamics",
     "id": 2,
-    "description": "Track your fitness, steps, sleep, and health goals in one app.",
-    "size": 32.7,
-    "reviews": 8765,
-    "ratingAvg": 4.3,
+    "description": "Edit photos with filters, AI touch-ups, and a professional toolset right on your phone.",
+    "size": 80,
+    "reviews": 5400,
+    "ratingAvg": 4.8,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 3500 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/BH8x2K3X/img15.jpg",
+    "title": "NoteVerse",
+    "companyName": "Skyline Labs",
+    "id": 3,
+    "description": "A smart note-taking app with markdown support, cloud sync, and voice input.",
+    "size": 25,
+    "reviews": 2100,
+    "ratingAvg": 4.5,
     "downloads": 300000,
     "ratings": [
-      { "name": "1 star", "count": 210 },
-      { "name": "2 star", "count": 140 },
-      { "name": "3 star", "count": 580 },
-      { "name": "4 star", "count": 1900 },
-      { "name": "5 star", "count": 5935 }
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 990 }
     ]
   },
   {
-    "image": "https://picsum.photos/300/600?random=3",
-    "title": "SnapCook",
-    "companyName": "FoodieApps Co.",
-    "id": 3,
-    "description": "Scan ingredients and get recipes instantly. Your smart kitchen companion.",
-    "size": 18.2,
-    "reviews": 5400,
-    "ratingAvg": 4.5,
-    "downloads": 200000,
-    "ratings": [
-      { "name": "1 star", "count": 80 },
-      { "name": "2 star", "count": 60 },
-      { "name": "3 star", "count": 280 },
-      { "name": "4 star", "count": 1380 },
-      { "name": "5 star", "count": 3600 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/300/600?random=4",
-    "title": "MindSpace",
-    "companyName": "CalmLabs",
+    "image": "https://i.ibb.co.com/yFjCGF6k/img16.jpg",
+    "title": "FitMate",
+    "companyName": "ActiveCore",
     "id": 4,
-    "description": "Meditation and mindfulness for your everyday mental wellness.",
-    "size": 22.9,
-    "reviews": 12000,
-    "ratingAvg": 4.8,
-    "downloads": 800000,
+    "description": "Track your workouts, steps, and calories with a sleek interface and AI-based fitness suggestions.",
+    "size": 65,
+    "reviews": 8700,
+    "ratingAvg": 4.7,
+    "downloads": 2300000,
     "ratings": [
-      { "name": "1 star", "count": 50 },
-      { "name": "2 star", "count": 30 },
-      { "name": "3 star", "count": 200 },
-      { "name": "4 star", "count": 1800 },
-      { "name": "5 star", "count": 10000 }
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 340 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 5300 }
     ]
   },
   {
-    "image": "https://picsum.photos/300/600?random=5",
-    "title": "Learnify",
-    "companyName": "EduTech Global",
+    "image": "https://i.ibb.co.com/N65gCvLW/img18.jpg",
+    "title": "CookPal",
+    "companyName": "HomeChef Inc.",
     "id": 5,
-    "description": "Access video courses, practice quizzes, and track your learning progress.",
-    "size": 40.5,
-    "reviews": 15400,
-    "ratingAvg": 4.4,
-    "downloads": 600000,
+    "description": "Discover and save recipes with step-by-step instructions and smart grocery lists.",
+    "size": 55,
+    "reviews": 3100,
+    "ratingAvg": 4.3,
+    "downloads": 780000,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 1070 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/dwcPJmgn/img19.jpg",
+    "title": "FinanceGo",
+    "companyName": "BrightVault",
+    "id": 6,
+    "description": "A secure personal finance tracker with budgeting and expense analytics.",
+    "size": 60,
+    "reviews": 4900,
+    "ratingAvg": 4.6,
+    "downloads": 1250000,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 230 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 2830 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Jw5bDJ7c/img20.jpg",
+    "title": "LangLearn",
+    "companyName": "EduVerse",
+    "id": 7,
+    "description": "Master new languages with gamified lessons, quizzes, and AI speech recognition.",
+    "size": 75,
+    "reviews": 8900,
+    "ratingAvg": 4.8,
+    "downloads": 2600000,
     "ratings": [
       { "name": "1 star", "count": 300 },
-      { "name": "2 star", "count": 200 },
-      { "name": "3 star", "count": 1200 },
-      { "name": "4 star", "count": 5200 },
-      { "name": "5 star", "count": 8400 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/300/600?random=6",
-    "title": "TravelMate",
-    "companyName": "WanderTech",
-    "id": 6,
-    "description": "Plan, book, and explore travel itineraries with ease.",
-    "size": 28.4,
-    "reviews": 9200,
-    "ratingAvg": 4.2,
-    "downloads": 450000,
-    "ratings": [
-      { "name": "1 star", "count": 400 },
-      { "name": "2 star", "count": 260 },
-      { "name": "3 star", "count": 820 },
-      { "name": "4 star", "count": 2800 },
-      { "name": "5 star", "count": 3900 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/300/600?random=7",
-    "title": "ShopEase",
-    "companyName": "RetailSoft",
-    "id": 7,
-    "description": "Browse deals, order groceries & essentials with fast delivery.",
-    "size": 36.1,
-    "reviews": 20300,
-    "ratingAvg": 4.7,
-    "downloads": 1000000,
-    "ratings": [
-      { "name": "1 star", "count": 120 },
-      { "name": "2 star", "count": 80 },
-      { "name": "3 star", "count": 420 },
-      { "name": "4 star", "count": 5400 },
-      { "name": "5 star", "count": 14400 }
-    ]
-  },
-  {
-    "image": "https://picsum.photos/300/600?random=8",
-    "title": "NewsPulse",
-    "companyName": "MediaStream",
-    "id": 8,
-    "description": "Stay up‑to‑date with news summaries, topics, & personalized feed.",
-    "size": 20.0,
-    "reviews": 11000,
-    "ratingAvg": 4.1,
-    "downloads": 350000,
-    "ratings": [
-      { "name": "1 star", "count": 600 },
       { "name": "2 star", "count": 400 },
-      { "name": "3 star", "count": 1500 },
-      { "name": "4 star", "count": 3400 },
-      { "name": "5 star", "count": 5500 }
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 5900 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/KxdPLVP8/img21.jpg",
+    "title": "TuneBeats",
+    "companyName": "MelodySoft",
+    "id": 8,
+    "description": "A next-gen music streaming app with smart playlists and offline listening.",
+    "size": 90,
+    "reviews": 12000,
+    "ratingAvg": 4.9,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 450 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 7450 }
     ]
   }
 ]
