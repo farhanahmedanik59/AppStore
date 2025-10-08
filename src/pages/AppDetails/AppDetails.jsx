@@ -4,31 +4,83 @@ import { useLoaderData, useParams } from "react-router";
 import downloadPng from "../../assets/icon-downloads.png";
 import ratingPng from "../../assets/icon-ratings.png";
 import likePng from "../../assets/icon-review.png";
+import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis } from "recharts";
+import { addToLocalStorage, getLocalStorageData } from "../../assets/Utility/localstorage";
 
 const AppDetails = () => {
+  const [disableButton, setbutton] = useState(false);
+  {
+    window.scrollTo(0, 0);
+  }
+
   const { id } = useParams();
   const data = useLoaderData();
 
   const app = data.find((singleApp) => singleApp.id === parseInt(id));
-  console.log(app);
+  const barData = app.ratings;
+  useEffect(() => {
+    const data = getLocalStorageData();
+    if (data.includes(app.id)) {
+      setbutton(true);
+    }
+  }, []);
   return (
-    <div className="max-w-[80%] m-auto  ">
-      <div className="flex ">
-        <img src={app.image} className="h-[350px] w-[350px]" alt="" />
-        <div className="ml-[40px] w-full">
-          <div className="w-full">
-            <h1 className="text-[32px] inter font-bold">{app.title}</h1>
-            <h1 className="text-[#627382] font-bold">{app.companyName}</h1>
-            <hr className="mt-[40px]" />
-          </div>
-          <div className="mt-[40px]">
-            <div>
-              <img src={downloadPng} alt="" />
-              <h1 className="inter text-[#001931] mt-4">Downloads</h1>
-              <h1 className="text-[#001931] inter font-extrabold text-[40px]">{app.downloads / 1000}M</h1>
+    <div className="bg-[#faf9f9] max-w-[80%] m-auto ">
+      <div className="m-auto pt-[80px]  ">
+        <div className="flex ">
+          <img src={app.image} className="h-[350px] w-[350px]" alt="" />
+          <div className="ml-[40px] w-full">
+            <div className="w-full">
+              <h1 className="text-[32px] inter font-bold">{app.title}</h1>
+              <h1 className="text-[#627382] font-bold">
+                Developed by <span className="text-[#71348d]">{app.companyName}</span>
+              </h1>
+              <hr className="mt-[40px]  bg-[#2c4a66] h-[1px] border-none" />
             </div>
+            <div className="mt-[40px] flex gap-[70px]">
+              <div>
+                <img src={downloadPng} alt="" />
+                <h1 className="inter text-[#001931] mt-4">Downloads</h1>
+                <h1 className="text-[#001931] inter font-extrabold text-[40px]">{app.downloads / 1000}M</h1>
+              </div>
+              <div>
+                <img src={ratingPng} alt="" />
+                <h1 className="inter text-[#001931] mt-4">Average Ratings</h1>
+                <h1 className="text-[#001931] inter font-extrabold text-[40px]">{app.ratingAvg}</h1>
+              </div>
+              <div>
+                <img src={likePng} alt="" />
+                <h1 className="inter text-[#001931] mt-4">Total Reviews</h1>
+                <h1 className="text-[#001931] inter font-extrabold text-[40px]">{app.reviews}</h1>
+              </div>
+            </div>
+            <button
+              disabled={disableButton}
+              onClick={() => {
+                addToLocalStorage(app.id);
+                setbutton(true);
+              }}
+              className={`btn bg-[#00D390] text-white `}
+            >
+              {disableButton ? "Installed" : `Install Now (${app.size} MB)`}
+            </button>
           </div>
         </div>
+      </div>
+      <hr className="mt-[40px] border-none bg-[#2c4a66] h-[1px]" />
+      <h1 className="ml-4 mt-[40px] inter text-[#001931] font-semibold">Ratings</h1>
+      <div className="w-[100%] h-[400px] mt-[24px]">
+        <ResponsiveContainer width="100%" height="100%">
+          <BarChart data={barData} layout="vertical">
+            <Bar dataKey="count" fill="#FF8811"></Bar>
+            <XAxis tickLine={false} axisLine={false} type="number" dataKey="count"></XAxis>
+            <YAxis tickLine={false} axisLine={false} type="category" dataKey="name"></YAxis>
+          </BarChart>
+        </ResponsiveContainer>
+      </div>
+      <div>
+        <h1 className="mt-[25px] text-[24px] inter font-semibolds">Description</h1>
+        <p className="mt-[24px] inter text-[#627382] text-[20px] pb-[60px]">{app.description}</p>
       </div>
     </div>
   );

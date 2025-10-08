@@ -5,6 +5,9 @@ import TrendingAppComponent from "../Root/Home/TrendingApps/TrendingAppComponent
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 const AllApps = () => {
+  {
+    window.scrollTo(0, 0);
+  }
   const [allData, setAllData] = useState([]);
   const [filtered, setFiltered] = useState([]);
   const [search, setSearch] = useState("");
