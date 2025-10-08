@@ -8,8 +8,8 @@ const TrendingAppComponent = ({ singleApp }) => {
   return (
     <Link to={`/apps/${id}`}>
       <div className="card bg-base-100  shadow-lg">
-        <figure className="p-4 ">
-          <img src={image} className="h-90 w-full shadow-sm rounded-md" alt={description} />
+        <figure className="p-6 ">
+          <img src={image} className="h-70 w-full shadow-sm rounded-md " alt={description} />
         </figure>
         <div className="card-body">
           <div className="text-start">

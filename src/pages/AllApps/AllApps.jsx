@@ -8,15 +8,25 @@ const AllApps = () => {
   const [allData, setAllData] = useState([]);
   const [filtered, setFiltered] = useState([]);
   const [search, setSearch] = useState("");
+  const [loader, setLoader] = useState(true);
   useEffect(() => {
-    axios.get("/allApps.json").then((response) => setAllData(response.data));
+    const load = async () => {
+      setLoader(true);
+      const res = await axios.get("/allApps.json");
+      const data = res.data;
+      setAllData(data);
+      setLoader(false);
+    };
+    load();
   }, []);
 
   const handleSearch = (e) => {
+    setLoader(true);
     const inputValue = e.target.value;
     const match = allData.filter((appdata) => appdata.title.includes(inputValue));
     setFiltered(match);
     setSearch(inputValue);
+    setLoader(false);
   };
   return (
     <div className="min-h-[100vh]">
@@ -36,22 +46,26 @@ const AllApps = () => {
           </label>
         </div>
       </div>
-      {search.length === 0 ? (
-        <div className="grid grid-cols-4 max-w-[80%] m-auto gap-4 pt-4">
-          {allData.map((singleApp) => (
-            <TrendingAppComponent singleApp={singleApp} key={singleApp.id}></TrendingAppComponent>
-          ))}
-        </div>
-      ) : filtered.length === 0 ? (
-        <h1 className="text-6xl font-bold h-[62vh] flex items-center justify-center">No Apps Found</h1>
-      ) : (
-        <div className="grid grid-cols-4 max-w-[80%] m-auto gap-4 pt-4">
-          {" "}
-          {filtered.map((singleApp) => (
-            <TrendingAppComponent singleApp={singleApp} key={singleApp.id}></TrendingAppComponent>
-          ))}
-        </div>
-      )}
+      {loader ? <span className="loading loading-dots loading-xl h-[100vh] flex justify-center m-auto"></span> : ""}
+
+      <div className={loader ? "hidden" : ""}>
+        {search.length === 0 ? (
+          <div className="grid grid-cols-4 max-w-[80%] m-auto gap-4 pt-4">
+            {allData.map((singleApp) => (
+              <TrendingAppComponent singleApp={singleApp} key={singleApp.id}></TrendingAppComponent>
+            ))}
+          </div>
+        ) : filtered.length === 0 ? (
+          <h1 className="text-6xl font-bold h-[62vh] flex items-center justify-center">No Apps Found</h1>
+        ) : (
+          <div className="grid grid-cols-4 max-w-[80%] m-auto gap-4 pt-4">
+            {" "}
+            {filtered.map((singleApp) => (
+              <TrendingAppComponent singleApp={singleApp} key={singleApp.id}></TrendingAppComponent>
+            ))}
+          </div>
+        )}
+      </div>
     </div>
   );
 };
