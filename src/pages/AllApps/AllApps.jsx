@@ -1,0 +1,59 @@
+import axios from "axios";
+import React, { useEffect, useState } from "react";
+import TrendingAppComponent from "../Root/Home/TrendingApps/TrendingAppComponent/TrendingAppComponent";
+
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+
+const AllApps = () => {
+  const [allData, setAllData] = useState([]);
+  const [filtered, setFiltered] = useState([]);
+  const [search, setSearch] = useState("");
+  useEffect(() => {
+    axios.get("/allApps.json").then((response) => setAllData(response.data));
+  }, []);
+
+  const handleSearch = (e) => {
+    const inputValue = e.target.value;
+    const match = allData.filter((appdata) => appdata.title.includes(inputValue));
+    setFiltered(match);
+    setSearch(inputValue);
+  };
+  return (
+    <div className="min-h-[100vh]">
+      <h1 className="text-[48px] text-[#001931] text-center font-bold inter pt-[80px]">Our All Applications</h1>
+      <p className="text-[#627382] text-center inter mt-[16px]">Explore All Apps on the Market developed by us. We code for Millions</p>
+      <div className="flex justify-between max-w-[80%] m-auto items-center">
+        <h1>({allData.length}) Apps Found</h1>
+        <div>
+          <label className="input">
+            <svg className="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <g strokeLinejoin="round" strokeLinecap="round" strokeWidth="2.5" fill="none" stroke="currentColor">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </g>
+            </svg>
+            <input type="Search Apps" onChange={handleSearch} className="grow" placeholder="Search" />
+          </label>
+        </div>
+      </div>
+      {search.length === 0 ? (
+        <div className="grid grid-cols-4 max-w-[80%] m-auto gap-4 pt-4">
+          {allData.map((singleApp) => (
+            <TrendingAppComponent singleApp={singleApp} key={singleApp.id}></TrendingAppComponent>
+          ))}
+        </div>
+      ) : filtered.length === 0 ? (
+        <h1 className="text-6xl font-bold h-[62vh] flex items-center justify-center">No Apps Found</h1>
+      ) : (
+        <div className="grid grid-cols-4 max-w-[80%] m-auto gap-4 pt-4">
+          {" "}
+          {filtered.map((singleApp) => (
+            <TrendingAppComponent singleApp={singleApp} key={singleApp.id}></TrendingAppComponent>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default AllApps;

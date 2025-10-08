@@ -11,10 +11,10 @@ const TrendingApps = () => {
   }, []);
 
   return (
-    <div className="max-w-[90%] m-auto ">
+    <div className="max-w-[80%] m-auto ">
       <h1 className="mt-[80px] text-[48px] font-bold inter">Trending Apps</h1>
       <p className="mt-[16px] text-[#627382] inter">Explore All Trending Apps on the Market developed by us</p>
-      <div className="mt-[40px] grid grid-cols-4 gap-3.5">
+      <div className="mt-[40px] grid grid-cols-4 gap-4">
         {appData.map((singleApp) => (
           <TrendingAppComponent singleApp={singleApp} key={singleApp.id}></TrendingAppComponent>
         ))}

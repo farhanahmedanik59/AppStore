@@ -7,15 +7,13 @@ const TrendingAppComponent = ({ singleApp }) => {
   const { image, title, ratingAvg, description, id } = singleApp;
   return (
     <Link to={`/apps/${id}`}>
-      <div className="card bg-base-100  shadow-sm">
+      <div className="card bg-base-100  shadow-lg">
         <figure className="p-4 ">
           <img src={image} className="h-90 w-full shadow-sm rounded-md" alt={description} />
         </figure>
         <div className="card-body">
-          <div>
-            <p className="text-[20px] inter text-[#001931]">
-              {title}: {description}
-            </p>
+          <div className="text-start">
+            <p className="text-[20px] inter text-[#001931]">{title}</p>
           </div>
 
           <div className="card-actions flex justify-between ">

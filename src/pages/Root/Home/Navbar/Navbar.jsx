@@ -23,7 +23,7 @@ const Navbar = () => {
           </div>
           <div className="flex items-center">
             <img src={logo} className="h-[40px] w-[40px]" alt="" />
-            <h1>HERO.IO</h1>
+            <h1 className="text-[#9F62F2] font-bold inter">HERO.IO</h1>
           </div>
         </div>
         <div className="navbar-center hidden lg:flex">
