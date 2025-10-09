@@ -8,7 +8,7 @@ import TrendingApps from "./TrendingApps/TrendingApps";
 const Home = () => {
   return (
     <div className="text-center pt-[80px]">
-      <h1 className="text-[72px] inter font-semibold text-[#001931]">
+      <h1 className="md:text-[72px] text-5xl inter font-semibold text-[#001931]">
         We Build <br /> <span className="text-[#9F62F2]">Productive</span> Apps
       </h1>
       <p className="text-[#627382] mt-4">
@@ -38,8 +38,8 @@ const Home = () => {
         <img src={heropng} alt="" />
       </div>
       <div className="bg-gradient-to-br from-blue-500 to-purple-600 text-white">
-        <h2 className="inter font-extrabold text-[48px] text-center pt-[80px]">Trusted by Millions, Built for You</h2>
-        <div className="mt-[40px] pb-[80px] flex justify-center gap-[200px]">
+        <h2 className="inter font-extrabold text-[48px] text-center pt-[80px] p-1 ">Trusted by Millions, Built for You</h2>
+        <div className="mt-[40px] pb-[80px] flex flex-col md:flex-row justify-center md:gap-[200px] gap-[80px]">
           <div className="text-white">
             <p className="inter">Total Downloads</p>
             <h1 className=" text-[65px] font-extrabold">29.6M</h1>

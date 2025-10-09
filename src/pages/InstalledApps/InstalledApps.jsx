@@ -9,11 +9,23 @@ const InstalledApps = () => {
   const alldata = useLoaderData();
   const [store, setStored] = useState([]);
   const storedData = getLocalStorageData();
+  const [loading, setLoading] = useState(true);
   useEffect(() => {
     const storedApps = alldata.filter((app) => storedData.includes(app.id));
     setData(storedApps);
     setStored(storedApps);
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 400);
+    return () => clearTimeout(timer);
   }, []);
+  if (loading) {
+    return (
+      <div className="flex justify-center text-center items-center h-[80vh]">
+        <span className="loading loading-dots loading-xl"></span>
+      </div>
+    );
+  }
   const handledelete = (id, title) => {
     toast(`! ${title} Unistalled From Your Device`);
 
@@ -42,7 +54,7 @@ const InstalledApps = () => {
       </div>
       <div className="mt-[40px]">
         <div className="flex justify-between items-center">
-          <h1>Apps Found</h1>
+          <h1>({data.length}) Apps Found</h1>
           <select defaultValue="Sort By" className="select">
             <option disabled={true}>Sort By</option>
             <option onClick={() => handleSort("lowhigh")}>Low-High</option>
@@ -51,7 +63,7 @@ const InstalledApps = () => {
         </div>
         <div>
           {data.map((app) => (
-            <InstalledAppsComponent app={app} setData={setData} handledelete={handledelete}></InstalledAppsComponent>
+            <InstalledAppsComponent app={app} setData={setData} key={app.id} handledelete={handledelete}></InstalledAppsComponent>
           ))}
         </div>
       </div>

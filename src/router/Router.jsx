@@ -38,4 +38,3 @@ export const router = createBrowserRouter([
     ],
   },
 ]);
-// have to add loader in every page change

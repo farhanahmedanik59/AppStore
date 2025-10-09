@@ -19,18 +19,30 @@ const AppDetails = () => {
 
   const app = data.find((singleApp) => singleApp.id === parseInt(id));
   const barData = app.ratings;
+  const [loading, setLoading] = useState(true);
   useEffect(() => {
     const data = getLocalStorageData();
     if (data.includes(app.id)) {
       setbutton(true);
     }
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 400);
+    return () => clearTimeout(timer);
   }, []);
+  if (loading) {
+    return (
+      <div className="flex justify-center text-center items-center h-[80vh]">
+        <span className="loading loading-dots loading-xl"></span>
+      </div>
+    );
+  }
   return (
     <div className="bg-[#faf9f9] max-w-[80%] m-auto ">
       <div className="m-auto pt-[80px]  ">
-        <div className="flex ">
-          <img src={app.image} className="h-[350px] w-[350px]" alt="" />
-          <div className="ml-[40px] w-full">
+        <div className="flex flex-col md:flex-row ">
+          <img src={app.image} className="h-[350px] w-[350px] rounded-md" alt="" />
+          <div className="md:ml-[40px] w-full">
             <div className="w-full">
               <h1 className="text-[32px] inter font-bold">{app.title}</h1>
               <h1 className="text-[#627382] font-bold">
@@ -38,7 +50,7 @@ const AppDetails = () => {
               </h1>
               <hr className="mt-[40px]  bg-[#2c4a66] h-[1px] border-none" />
             </div>
-            <div className="mt-[40px] flex gap-[70px]">
+            <div className="mt-[40px] flex md:flex-row flex-row  md:gap-[70px] gap-5">
               <div>
                 <img src={downloadPng} alt="" />
                 <h1 className="inter text-[#001931] mt-4">Downloads</h1>
@@ -62,7 +74,7 @@ const AppDetails = () => {
                 setbutton(true);
                 toast(`! ${app.title} Installed Successfylly`);
               }}
-              className={`btn bg-[#00D390] text-white `}
+              className={`btn bg-[#00D390] text-white mt-5 md:mt-3 `}
             >
               {disableButton ? "Installed" : `Install Now (${app.size} MB)`}
             </button>

@@ -15,9 +15,15 @@ const Navbar = () => {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" />{" "}
               </svg>
             </div>
-            <ul tabIndex={0} className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-              <li>
-                <a>Item 1</a>
+            <ul tabIndex={0} className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-4 w-52 p-2 shadow">
+              <li className="inter font-semibold">
+                <NavLink to={"/"}>Home</NavLink>
+              </li>
+              <li className="inter font-semibold">
+                <NavLink to={"/apps"}>Apps</NavLink>
+              </li>
+              <li className="inter font-semibold">
+                <NavLink to={"/installedApps"}>Installation</NavLink>
               </li>
             </ul>
           </div>
@@ -37,9 +43,7 @@ const Navbar = () => {
               <NavLink to={"/apps"}>Apps</NavLink>
             </li>
             <li className="inter font-semibold">
-              <NavLink to={"/installedApps"}>
-                <a>Installation</a>
-              </NavLink>
+              <NavLink to={"/installedApps"}>Installation</NavLink>
             </li>
           </ul>
         </div>

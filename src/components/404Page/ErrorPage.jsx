@@ -3,7 +3,7 @@ import errorpage from "../../assets/App-Error.png";
 import { Link } from "react-router";
 const ErrorPage = () => {
   return (
-    <div className="h-[100vh] flex flex-col justify-center items-center">
+    <div className="pb-23 pt-6 flex flex-col justify-center items-center">
       <div className="text-center">
         <img src={errorpage} alt="" />
         <h1 className="text-[#001931] mt-[24px]">Oops, page not found!</h1>
