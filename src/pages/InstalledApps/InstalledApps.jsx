@@ -39,10 +39,10 @@ const InstalledApps = () => {
   };
   const handleSort = (sort) => {
     if (sort === "lowhigh") {
-      const sorted = [...store].sort((a, b) => a.size - b.size);
+      const sorted = [...store].sort((a, b) => a.downloads - b.downloads);
       setData(sorted);
     } else {
-      const sorted = [...store].sort((a, b) => b.size - a.size);
+      const sorted = [...store].sort((a, b) => b.downloads - a.downloads);
       setData(sorted);
     }
   };

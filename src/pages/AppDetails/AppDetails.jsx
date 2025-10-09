@@ -74,7 +74,7 @@ const AppDetails = () => {
                 setbutton(true);
                 toast(`! ${app.title} Installed Successfylly`);
               }}
-              className={`btn bg-[#00D390] text-white mt-5 md:mt-3 `}
+              className={`btn bg-[#00D390] text-white mt-5 md:mt-3  `}
             >
               {disableButton ? "Installed" : `Install Now (${app.size} MB)`}
             </button>
