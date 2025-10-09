@@ -4,6 +4,8 @@ import Home from "../pages/Root/Home/Home";
 import AllApps from "../pages/AllApps/AllApps";
 import AppDetails from "../pages/AppDetails/AppDetails";
 import InstalledApps from "../pages/InstalledApps/InstalledApps";
+import Page404 from "../components/404Page/Page404";
+import ErrorPage from "../components/404Page/ErrorPage";
 
 export const router = createBrowserRouter([
   {
@@ -20,7 +22,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "/apps/:id",
-        errorElement: <div>server error</div>,
+        errorElement: <ErrorPage></ErrorPage>,
         loader: () => fetch("/allApps.json"),
         Component: AppDetails,
       },
@@ -29,6 +31,11 @@ export const router = createBrowserRouter([
         Component: InstalledApps,
         loader: () => fetch("/allApps.json"),
       },
+      {
+        path: "*",
+        Component: Page404,
+      },
     ],
   },
 ]);
+// have to add loader in every page change

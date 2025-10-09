@@ -26,17 +26,20 @@ const AllApps = () => {
   const handleSearch = (e) => {
     setLoader(true);
     const inputValue = e.target.value;
-    const match = allData.filter((appdata) => appdata.title.includes(inputValue));
-    setFiltered(match);
-    setSearch(inputValue);
-    setLoader(false);
+    setTimeout(() => {
+      const match = allData.filter((appdata) => appdata.title.toLowerCase().includes(inputValue.toLowerCase()));
+      setFiltered(match);
+      setSearch(inputValue);
+      setLoader(false);
+    }, 200);
   };
   return (
     <div className="min-h-[100vh]">
       <h1 className="text-[48px] text-[#001931] text-center font-bold inter pt-[80px]">Our All Applications</h1>
       <p className="text-[#627382] text-center inter mt-[16px]">Explore All Apps on the Market developed by us. We code for Millions</p>
       <div className="flex justify-between max-w-[80%] m-auto items-center">
-        <h1>({allData.length}) Apps Found</h1>
+        {/* <h1>({allData.length}) Apps Found</h1> */}
+        <h1>({search.length > 0 ? filtered.length : allData.length}) Apps Found</h1>
         <div>
           <label className="input">
             <svg className="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">

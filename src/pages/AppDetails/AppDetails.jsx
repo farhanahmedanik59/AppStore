@@ -6,6 +6,7 @@ import ratingPng from "../../assets/icon-ratings.png";
 import likePng from "../../assets/icon-review.png";
 import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis } from "recharts";
 import { addToLocalStorage, getLocalStorageData } from "../../assets/Utility/localstorage";
+import { toast, ToastContainer } from "react-toastify";
 
 const AppDetails = () => {
   const [disableButton, setbutton] = useState(false);
@@ -59,6 +60,7 @@ const AppDetails = () => {
               onClick={() => {
                 addToLocalStorage(app.id);
                 setbutton(true);
+                toast(`! ${app.title} Installed Successfylly`);
               }}
               className={`btn bg-[#00D390] text-white `}
             >
@@ -82,6 +84,18 @@ const AppDetails = () => {
         <h1 className="mt-[25px] text-[24px] inter font-semibolds">Description</h1>
         <p className="mt-[24px] inter text-[#627382] text-[20px] pb-[60px]">{app.description}</p>
       </div>
+      <ToastContainer
+        position="top-right"
+        autoClose={2000}
+        hideProgressBar={false}
+        newestOnTop={false}
+        closeOnClick={true}
+        rtl={false}
+        pauseOnFocusLoss
+        draggable
+        pauseOnHover
+        theme="light"
+      ></ToastContainer>
     </div>
   );
 };

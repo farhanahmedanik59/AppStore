@@ -1,19 +1,41 @@
 import React, { useEffect, useState } from "react";
 import { useLoaderData } from "react-router";
 import { getLocalStorageData } from "../../assets/Utility/localstorage";
+import InstalledAppsComponent from "./InstalledAppsComponent/InstalledAppsComponent";
+import { toast, ToastContainer } from "react-toastify";
 
 const InstalledApps = () => {
   const [data, setData] = useState([]);
   const alldata = useLoaderData();
-
+  const [store, setStored] = useState([]);
+  const storedData = getLocalStorageData();
   useEffect(() => {
-    const storedData = getLocalStorageData();
     const storedApps = alldata.filter((app) => storedData.includes(app.id));
     setData(storedApps);
+    setStored(storedApps);
   }, []);
+  const handledelete = (id, title) => {
+    toast(`! ${title} Unistalled From Your Device`);
 
+    const localdata = getLocalStorageData();
+    const deleteID = localdata.filter((Id) => Id !== id);
+    const storedApps = store.filter((app) => deleteID.includes(app.id));
+    setStored(storedApps);
+    setData(storedApps);
+    const convert = JSON.stringify(deleteID);
+    localStorage.setItem("apps", convert);
+  };
+  const handleSort = (sort) => {
+    if (sort === "lowhigh") {
+      const sorted = [...store].sort((a, b) => a.size - b.size);
+      setData(sorted);
+    } else {
+      const sorted = [...store].sort((a, b) => b.size - a.size);
+      setData(sorted);
+    }
+  };
   return (
-    <div className="max-w-[80%] m-auto">
+    <div className="max-w-[80%] m-auto min-h-[100vh] pb-9">
       <div className="text-center">
         <h1 className="text-[48px] inter font-bold pt-[80px] text-[#001931]">Your Installed Apps</h1>
         <p className="mt-[24px] text-[20px] text-[#627382]">Explore All Trending Apps on the Market developed by us</p>
@@ -21,14 +43,30 @@ const InstalledApps = () => {
       <div className="mt-[40px]">
         <div className="flex justify-between items-center">
           <h1>Apps Found</h1>
-          <select defaultValue="Sort By Size" className="select">
-            <option>Low-High</option>
-            <option>High-Low</option>
+          <select defaultValue="Sort By" className="select">
+            <option disabled={true}>Sort By</option>
+            <option onClick={() => handleSort("lowhigh")}>Low-High</option>
+            <option onClick={() => handleSort("highlow")}>High-Low</option>
           </select>
         </div>
-        {/* <div className="border">dkjfkdfj</div> */}
-        have to make a new component for card
+        <div>
+          {data.map((app) => (
+            <InstalledAppsComponent app={app} setData={setData} handledelete={handledelete}></InstalledAppsComponent>
+          ))}
+        </div>
       </div>
+      <ToastContainer
+        position="top-right"
+        autoClose={2000}
+        hideProgressBar={false}
+        newestOnTop={false}
+        closeOnClick={true}
+        rtl={false}
+        pauseOnFocusLoss
+        draggable
+        pauseOnHover
+        theme="light"
+      ></ToastContainer>
     </div>
   );
 };
